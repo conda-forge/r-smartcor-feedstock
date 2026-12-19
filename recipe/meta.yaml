@@ -3,7 +3,7 @@
 
 package:
   name: r-smartcor
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e3faab1d28c6696b51076d50d759b6f5532637e93f924036a85f6b45c4197d4d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
